@@ -43,3 +43,6 @@ coverage/
 # .gitignore itself should be tracked
 !.gitignore
 
+node_modules/
+.next/
+.env
